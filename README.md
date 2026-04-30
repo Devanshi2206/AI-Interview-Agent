@@ -47,6 +47,11 @@ project/
 
 ---
 
+📸 Screenshots
+Home Page <img width="855" height="481" alt="image" src="https://github.com/user-attachments/assets/1b3e0ac1-376c-4689-8036-030ee4ac5603" />
+Result Page <img width="850" height="477" alt="image" src="https://github.com/user-attachments/assets/b1a7e7f5-b11d-43df-b983-ec3db79000d9" />
+
+
 ## 🛠️ Setup Instructions
 
 ### 1️⃣ Install Python
