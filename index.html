@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>Voice Interview</title>
+  <link rel="stylesheet" href="/static/styles.css"/>
+</head>
+<body>
+  <div class="topbar">
+    <div class="title">🎤 AI Voice Interviewer</div>
+
+    <select id="uiMode">
+      <option value="A">A — ChatGPT style</option>
+      <option value="B">B — Minimal</option>
+      <option value="C">C — Professional</option>
+    </select>
+
+    <button id="startBtn">Start Interview</button>
+    <button id="stopBtn" disabled>Stop</button>
+    <button id="downloadTranscript">Download Transcript</button>
+  </div>
+
+  <main>
+    <aside class="panel">
+      <h3>Conversation</h3>
+      <div id="chat"></div>
+    </aside>
+
+    <section class="panel">
+      <div id="status">Status: idle</div>
+      <div><input id="autoSpeak" type="checkbox" checked/> Auto speak</div>
+      <div><input id="preprocessFiller" type="checkbox" checked/> Remove fillers</div>
+      <div id="micWave">🎙️</div>
+    </section>
+
+    <aside class="panel">
+      <h3>Transcript</h3>
+      <textarea id="transcript" readonly></textarea>
+    </aside>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
